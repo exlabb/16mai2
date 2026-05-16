@@ -1,0 +1,1727 @@
+[
+  {
+    "id": "sunny-hills",
+    "day": 1,
+    "title": "Sunny Hills",
+    "latitude": 35.6656994,
+    "longitude": 139.7162105,
+    "category": "boutique",
+    "categories": [
+      "boutique"
+    ],
+    "categoryLabels": [
+      "Boutique"
+    ],
+    "shortDescription": "Boutique de gâteaux ananas taïwanais enveloppée dans un exosquelette de bois entrecroisé — le jigoku-gumi — technique ancestrale des charpentiers japonais utilisée ici en trois dimensions. L'entrelacs de poutres 60×60 mm tisse une nue végétale dans les rues feutrées d'Aoyama.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Sunny_Hills_by_Kengo_Kuma.JPG",
+    "architect": "Kengo Kuma",
+    "year": 2013,
+    "cityOrArea": "Minami-Aoyama, Tokyo",
+    "tags": [
+      "Boutique"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sunny%20Hills%20at%20Minami-Aoyama%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMVkVXfSAnH/",
+    "instagramShortcode": "DMVkVXfSAnH",
+    "keywords": [
+      "bois",
+      "jigoku-gumi",
+      "treillis",
+      "artisanat",
+      "organique",
+      "contemporain",
+      "kuma"
+    ]
+  },
+  {
+    "id": "meiji-jingu",
+    "day": 2,
+    "title": "Sanctuaire Meiji Jingū",
+    "latitude": 35.6763976,
+    "longitude": 139.6993259,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Sanctuaire shintoïste dédié à l'Empereur Meiji, enclos dans 70 hectares de forêt urbaine artificielle plantée en 1920 par des volontaires de tout l'archipel. L'axe de l'approche — la grande allée de gravier — est une leçon magistrale de promenade architecturale.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meiji_Shrine_Harajuku_Tokyo.JPG",
+    "architect": "Traditionnel",
+    "year": 1920,
+    "cityOrArea": "Harajuku, Tokyo",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Meiji%20Jingu%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMYAaIuyy4h/",
+    "instagramShortcode": "DMYAaIuyy4h",
+    "keywords": [
+      "shinto",
+      "forêt",
+      "sacré",
+      "axe",
+      "torii",
+      "sanctuaire",
+      "spirituel"
+    ]
+  },
+  {
+    "id": "yoyogi-gymnasium",
+    "day": 3,
+    "title": "Gymnase National de Yoyogi",
+    "latitude": 35.6676472,
+    "longitude": 139.7001458,
+    "category": "sport",
+    "categories": [
+      "sport"
+    ],
+    "categoryLabels": [
+      "Sport"
+    ],
+    "shortDescription": "Construit pour les JO de 1964, ce chef-d'œuvre de la structure suspendue déploie deux toitures en câbles d'acier en spirale. Kenzo Tange synthétise la tente nomade, la pagode et le brutalisme pour signer l'édifice qui a changé l'image du Japon.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yoyogi-National-Gymnasium-01.jpg",
+    "architect": "Kenzo Tange",
+    "year": 1964,
+    "cityOrArea": "Shibuya, Tokyo",
+    "tags": [
+      "Sport"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yoyogi%20National%20Gymnasium%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMa47vYSlPS/",
+    "instagramShortcode": "DMa47vYSlPS",
+    "keywords": [
+      "brutalisme",
+      "structure",
+      "câbles suspendus",
+      "olympique",
+      "monumental",
+      "béton",
+      "tente",
+      "tange"
+    ]
+  },
+  {
+    "id": "spiral",
+    "day": 4,
+    "title": "Spiral",
+    "latitude": 35.6636806,
+    "longitude": 139.711596,
+    "category": "culture",
+    "categories": [
+      "culture"
+    ],
+    "categoryLabels": [
+      "Culture"
+    ],
+    "shortDescription": "Complexe culturel d'Omotesando fondé sur une façade damier aluminium et un atrium en spirale sur cinq niveaux. Chef-d'œuvre du postmodernisme japonais par Maki, sa rampe hélicoïdale intérieure est l'espace public le plus élégant des années 80 à Tokyo.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Spiral_Building.jpg",
+    "architect": "Fumihiko Maki",
+    "year": 1985,
+    "cityOrArea": "Omotesando, Tokyo",
+    "tags": [
+      "Culture"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Spiral%20Aoyama%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMdgtcdydgE/",
+    "instagramShortcode": "DMdgtcdydgE",
+    "keywords": [
+      "postmodernisme",
+      "atrium",
+      "hélice",
+      "damier",
+      "aluminium",
+      "années 80"
+    ]
+  },
+  {
+    "id": "taro-okamoto-museum",
+    "day": 5,
+    "title": "Musée Taro Okamoto",
+    "latitude": 35.608061,
+    "longitude": 139.557501,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Bâtiment de 1954 par Junzo Sakakura, disciple de Le Corbusier, recyclé pour abriter l'œuvre flamboyante de Taro Okamoto. L'architecture brutaliste sobrement moderniste forme un contrepoint parfait à la puissance instinctuelle de la peinture.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Taro_Okamoto_Museum_of_Art,_Kawasaki_2010.jpg",
+    "architect": "Junzo Sakakura",
+    "year": 1954,
+    "cityOrArea": "Kawasaki, Kanagawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Taro%20Okamoto%20Museum%20of%20Art%2C%20Kawasaki%2C%20Kanagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMgLmbmzqZ7/",
+    "instagramShortcode": "DMgLmbmzqZ7",
+    "keywords": [
+      "modernisme",
+      "corbusier",
+      "béton",
+      "années 50",
+      "art"
+    ]
+  },
+  {
+    "id": "national-art-center",
+    "day": 6,
+    "title": "Centre National des Arts de Tokyo",
+    "latitude": 35.665289,
+    "longitude": 139.726374,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Plus grande surface d'exposition du Japon, dernière œuvre de Kisho Kurokawa. La façade ondulée en verre sur 200 mètres porte deux cônes inversés en suspension — spectaculaire manifeste du métabolisme tardif.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/National_Art_Center_Tokyo.JPG",
+    "architect": "Kisho Kurokawa",
+    "year": 2007,
+    "cityOrArea": "Roppongi, Tokyo",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20National%20Art%20Center%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMiqhE1z9cD/",
+    "instagramShortcode": "DMiqhE1z9cD",
+    "keywords": [
+      "métabolisme",
+      "verre",
+      "organique",
+      "ondulé",
+      "monumental",
+      "kurokawa"
+    ]
+  },
+  {
+    "id": "21-21-design-sight",
+    "day": 7,
+    "title": "21_21 Design Sight",
+    "latitude": 35.6675248,
+    "longitude": 139.7305214,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée de design fondé par Issey Miyake. Deux plaques d'acier cor-ten plongent dans la terre selon une géométrie radicale d'Ando, créant des galeries semi-souterraines baignées de lumière zénithale.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/21_21DesignSight01s3200.jpg",
+    "architect": "Tadao Ando",
+    "year": 2007,
+    "cityOrArea": "Roppongi, Tokyo",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=21%2021%20Design%20Sight%2C%20Tokyo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMpuKRFy7CA/",
+    "instagramShortcode": "DMpuKRFy7CA",
+    "keywords": [
+      "corten",
+      "souterrain",
+      "géométrie",
+      "minimal",
+      "design",
+      "ando"
+    ]
+  },
+  {
+    "id": "yokohama-terminal",
+    "day": 8,
+    "title": "Terminal International de Passagers de Yokohama",
+    "latitude": 35.4509245,
+    "longitude": 139.6470083,
+    "category": "transport",
+    "categories": [
+      "transport"
+    ],
+    "categoryLabels": [
+      "Transport"
+    ],
+    "shortDescription": "430 mètres de quai transformés en topographie habitée. La FOA efface la frontière entre sol, mur et plafond par des surfaces pliées — le premier grand bâtiment du monde entièrement conçu par ordinateur, devenu parc public sur la baie.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yokohama_International_Port_Terminal.jpg",
+    "architect": "FOA (Moussavi & Zaera-Polo)",
+    "year": 2002,
+    "cityOrArea": "Naka, Yokohama",
+    "tags": [
+      "Transport"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yokohama%20International%20Passenger%20Terminal%2C%20Yokohama%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMtQMe9gFOc/",
+    "instagramShortcode": "DMtQMe9gFOc",
+    "keywords": [
+      "paramétrique",
+      "pli",
+      "surface",
+      "topographie",
+      "numérique",
+      "infrastructure",
+      "promenade"
+    ]
+  },
+  {
+    "id": "moa-atami",
+    "day": 9,
+    "title": "MOA Musée d'Art d'Atami",
+    "latitude": 35.1092776,
+    "longitude": 139.0751998,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée perché sur une falaise au-dessus d'Atami. Un tunnel d'escalators conduit vers des jardins et tatamis avec vue sur l'océan. Rénové par Taniguchi en 2017, il abrite plusieurs trésors nationaux japonais.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/MOA_museum_atami_jp.jpg",
+    "architect": "Yoshio Taniguchi",
+    "year": 1982,
+    "cityOrArea": "Atami, Shizuoka",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=MOA%20Museum%20of%20Art%2C%20Atami%2C%20Shizuoka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DMyiyTONv1x/",
+    "instagramShortcode": "DMyiyTONv1x",
+    "keywords": [
+      "marbre",
+      "escalators",
+      "sérénité",
+      "art-déco",
+      "panorama",
+      "taniguchi"
+    ]
+  },
+  {
+    "id": "enoura-observatory",
+    "day": 10,
+    "title": "Enoura Observatory",
+    "latitude": 35.1881636,
+    "longitude": 139.1349591,
+    "category": "culture",
+    "categories": [
+      "culture",
+      "site",
+      "musee"
+    ],
+    "categoryLabels": [
+      "Culture",
+      "Site",
+      "Musée"
+    ],
+    "shortDescription": "Complexe de Hiroshi Sugimoto sur un promontoire au-dessus de la baie de Sagami. Alignements de pierre taillée, bains romains, scène de Nô au bord du vide : une méditation sur le temps, la lumière et l'horizon.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Enoura_observatory_2017.jpg",
+    "architect": "Hiroshi Sugimoto",
+    "year": 2017,
+    "cityOrArea": "Odawara, Kanagawa",
+    "tags": [
+      "Culture",
+      "Site",
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Enoura%20Observatory%2C%20Odawara%2C%20Kanagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DM1CQZDNGD1/",
+    "instagramShortcode": "DM1CQZDNGD1",
+    "keywords": [
+      "pierre",
+      "ritualisme",
+      "panorama",
+      "méditation",
+      "art-paysage",
+      "sugimoto"
+    ]
+  },
+  {
+    "id": "fuji-heritage-center",
+    "day": 11,
+    "title": "Centre du Patrimoine Mondial du Fuji",
+    "latitude": 35.22378,
+    "longitude": 138.608858,
+    "category": "culture",
+    "categories": [
+      "culture",
+      "musee"
+    ],
+    "categoryLabels": [
+      "Culture",
+      "Musée"
+    ],
+    "shortDescription": "Cône inversé en bois qui se reflète dans un bassin au pied du Fuji. Shigeru Ban reprend la forme de la montagne sacrée, la retourne et crée un espace public contemplatif — miroir symbolique tendu vers le volcan.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shizuoka_Fujisan_World_Heritage_Center.jpg",
+    "architect": "Shigeru Ban",
+    "year": 2017,
+    "cityOrArea": "Fujinomiya, Shizuoka",
+    "tags": [
+      "Culture",
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mt.%20Fuji%20World%20Heritage%20Centre%2C%20Shizuoka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DM5iGmvt4y7/",
+    "instagramShortcode": "DM5iGmvt4y7",
+    "keywords": [
+      "bois",
+      "cône inversé",
+      "miroir d'eau",
+      "symbolique",
+      "fuji",
+      "ban"
+    ]
+  },
+  {
+    "id": "toyota-museum-of-art",
+    "day": 12,
+    "title": "Musée Municipal d'Art de Toyota",
+    "latitude": 35.080028,
+    "longitude": 137.1509616,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée en béton et verre articulé par un jardin de sculptures. Taniguchi y déploie sa maîtrise du détail et de la lumière naturelle — l'escalier central flottant est l'un des espaces les plus purs de l'architecture japonaise contemporaine.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Municipal_Museum_of_Art.jpg",
+    "architect": "Yoshio Taniguchi",
+    "year": 1995,
+    "cityOrArea": "Toyota, Aichi",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Toyota%20Municipal%20Museum%20of%20Art%2C%20Toyota%2C%20Aichi%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DM_QvbIATfB/",
+    "instagramShortcode": "DM_QvbIATfB",
+    "keywords": [
+      "minimalisme",
+      "béton",
+      "lumière",
+      "sculpture",
+      "jardin",
+      "taniguchi"
+    ]
+  },
+  {
+    "id": "meiso-no-mori",
+    "day": 13,
+    "title": "Meiso no Mori — Crématorium de Kakamigahara",
+    "latitude": 35.4208464,
+    "longitude": 136.838144,
+    "category": "civique",
+    "categories": [
+      "civique"
+    ],
+    "categoryLabels": [
+      "Civique"
+    ],
+    "shortDescription": "Crématorium dont le toit s'évase en nuage de béton flottant sur des poteaux minces, au bord d'un lac. Toyo Ito transforme le programme le plus difficile en œuvre de sérénité absolue — la mort apprivoisée par la fluidité structurale.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Meiso_no_Mori_Municipal_Funeral_Hall.jpg",
+    "architect": "Toyo Ito",
+    "year": 2006,
+    "cityOrArea": "Kakamigahara, Gifu",
+    "tags": [
+      "Civique"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakamigahara%20Crematorium%20Meiso%20no%20Mori%2C%20Kakamigahara%2C%20Gifu%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNGq361yzuN/",
+    "instagramShortcode": "DNGq361yzuN",
+    "keywords": [
+      "béton",
+      "nuage",
+      "fluidité",
+      "lac",
+      "crématorium",
+      "organique",
+      "ito"
+    ]
+  },
+  {
+    "id": "gifu-media-cosmos",
+    "day": 14,
+    "title": "Minna no Mori — Gifu Media Cosmos",
+    "latitude": 35.4275297,
+    "longitude": 136.7599046,
+    "category": "bibliotheque",
+    "categories": [
+      "bibliotheque",
+      "culture",
+      "civique"
+    ],
+    "categoryLabels": [
+      "Bibliothèque",
+      "Culture",
+      "Civique"
+    ],
+    "shortDescription": "Médiathèque publique couverte d'un toit en bois lamellé-croisé aux plis organiques laissant filtrer la lumière à travers des globes de tissu suspendus. Toyo Ito réinvente la bibliothèque comme forêt intérieure habitable.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Gifu_Media_Cosmos_2015.jpg",
+    "architect": "Toyo Ito",
+    "year": 2015,
+    "cityOrArea": "Gifu",
+    "tags": [
+      "Bibliothèque",
+      "Culture",
+      "Civique"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Minna%20no%20Mori%20Gifu%20Media%20Cosmos%2C%20Gifu%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNJT5jySmAp/",
+    "instagramShortcode": "DNJT5jySmAp",
+    "keywords": [
+      "bois",
+      "lamellé-croisé",
+      "organique",
+      "lumière naturelle",
+      "bibliothèque",
+      "ito"
+    ]
+  },
+  {
+    "id": "shirakawa-go",
+    "day": 15,
+    "title": "Maisons de Shirakawa-go",
+    "latitude": 36.2577967,
+    "longitude": 136.9061975,
+    "category": "traditionnel",
+    "categories": [
+      "traditionnel",
+      "site"
+    ],
+    "categoryLabels": [
+      "Traditionnel",
+      "Site"
+    ],
+    "shortDescription": "Maisons gassho-zukuri aux toits de chaume en mains jointes pouvant atteindre 9 mètres pour résister aux neiges de la vallée. Ces maisons paysannes collectives UNESCO sont un chef-d'œuvre de l'architecture vernaculaire montagnarde.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shirakawa-go_Gassho-zukuri_Village01s3s4592.jpg",
+    "architect": "Traditionnel",
+    "year": null,
+    "cityOrArea": "Shirakawa, Gifu",
+    "tags": [
+      "Traditionnel",
+      "Site"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/6tthwYAPoLrPAPhNA",
+    "instagramUrl": "https://www.instagram.com/reel/DNOcPn8ylsB/",
+    "instagramShortcode": "DNOcPn8ylsB",
+    "keywords": [
+      "gassho-zukuri",
+      "chaume",
+      "vernaculaire",
+      "montagne",
+      "unesco",
+      "traditionnel",
+      "village"
+    ]
+  },
+  {
+    "id": "21st-century-museum",
+    "day": 16,
+    "title": "Musée d'Art du 21e Siècle de Kanazawa",
+    "latitude": 36.5608713,
+    "longitude": 136.6585251,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Disque de verre posé sur la ville, sans façade principale, ouvert dans toutes les directions. SANAA dissout la frontière entre musée et espace public — les salles de béton cylindriques forment un labyrinthe lumineux traversable librement.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/21st_Century_Museum_of_Contemporary_Art,_Kanazawa.jpg",
+    "architect": "SANAA",
+    "year": 2004,
+    "cityOrArea": "Kanazawa, Ishikawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=21st%20Century%20Museum%20of%20Contemporary%20Art%2C%20Kanazawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNT25ydT084/",
+    "instagramShortcode": "DNT25ydT084",
+    "keywords": [
+      "verre",
+      "disque",
+      "transparence",
+      "circulaire",
+      "contemporain",
+      "sanaa"
+    ]
+  },
+  {
+    "id": "dt-suzuki-museum",
+    "day": 17,
+    "title": "Musée D.T. Suzuki",
+    "latitude": 36.5576632,
+    "longitude": 136.6609126,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée dédié au philosophe bouddhiste D.T. Suzuki, conçu autour d'un bassin d'eau silencieux nommé 'water mirror'. Taniguchi traduit en architecture le concept zen de la vacuité : murs blancs, eau, ciel — rien n'est superflu.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/D.T._Suzuki_Museum_Kanazawa.jpg",
+    "architect": "Yoshio Taniguchi",
+    "year": 2011,
+    "cityOrArea": "Kanazawa, Ishikawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=D.T.%20Suzuki%20Museum%2C%20Kanazawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNWXFQuTDDJ/",
+    "instagramShortcode": "DNWXFQuTDDJ",
+    "keywords": [
+      "eau",
+      "zen",
+      "miroir",
+      "méditation",
+      "minimal",
+      "philosophie",
+      "taniguchi"
+    ]
+  },
+  {
+    "id": "toyama-glass-art-museum",
+    "day": 18,
+    "title": "Toyama Kirari — Musée d'Art du Verre",
+    "latitude": 36.6884159,
+    "longitude": 137.2151858,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Tour hybride mêlant médiathèque et musée du verre. Kengo Kuma fragmente le programme vertical en terrasses boisées intérieures, chaque palier offrant un rapport différent à la rue de Toyama.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyama_Kirari_2015.jpg",
+    "architect": "Kengo Kuma",
+    "year": 2015,
+    "cityOrArea": "Toyama",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Toyama%20Glass%20Art%20Museum%2C%20Toyama%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNbMb85yLJ-/",
+    "instagramShortcode": "DNbMb85yLJ-",
+    "keywords": [
+      "bois",
+      "atrium",
+      "terrasses",
+      "verre",
+      "contemporain",
+      "kuma"
+    ]
+  },
+  {
+    "id": "kinkakuji",
+    "day": 19,
+    "title": "Pavillon d'Or — Kinkaku-ji",
+    "latitude": 35.03937,
+    "longitude": 135.7292431,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Temple zen dont les deux étages supérieurs sont recouverts de feuilles d'or pur se reflétant dans le lac. Reconstruit en 1955, il concentre trois styles architecturaux japonais superposés : shinden, buke-zukuri et zen.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kinkaku-ji_the_Golden_Pavilion_in_Kyoto_overlooking_Kyoko-chi_(Mirror_Pond)_-_high_rez.jpg",
+    "architect": "Traditionnel",
+    "year": 1397,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kinkaku-ji%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNgg3E5SGm_/",
+    "instagramShortcode": "DNgg3E5SGm_",
+    "keywords": [
+      "or",
+      "zen",
+      "pavillon",
+      "lac",
+      "shogun",
+      "muromachi",
+      "kyoto"
+    ]
+  },
+  {
+    "id": "kyoto-station",
+    "day": 20,
+    "title": "Gare de Kyoto",
+    "latitude": 34.985849,
+    "longitude": 135.7587667,
+    "category": "transport",
+    "categories": [
+      "transport"
+    ],
+    "categoryLabels": [
+      "Transport"
+    ],
+    "shortDescription": "Immense cathédrale de verre et d'acier de 470 mètres de long, percée d'un grand escalier monumental menant à un jardin céleste. Hiroshi Hara assume la démesure dans la ville des temples — la gare comme espace urbain généreux et controversé.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_Station_Building.jpg",
+    "architect": "Hiroshi Hara",
+    "year": 1997,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Transport"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kyoto%20Station%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNlnKqwyPbn/",
+    "instagramShortcode": "DNlnKqwyPbn",
+    "keywords": [
+      "verre",
+      "acier",
+      "monumental",
+      "postmoderne",
+      "gare",
+      "controversé",
+      "hara"
+    ]
+  },
+  {
+    "id": "ryoan-ji",
+    "day": 21,
+    "title": "Temple Ryōan-ji",
+    "latitude": 35.0344943,
+    "longitude": 135.7182634,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Le jardin de pierres sèches le plus célèbre du monde : 15 pierres sur un rectangle de gravier blanc ratissé, dont jamais plus de 14 ne sont visibles depuis un seul point. L'espace minimal comme espace infini.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ryoan-ji_Zen_garden.jpg",
+    "architect": "Traditionnel",
+    "year": 1450,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ryoan-ji%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DNqyLP2y1Vt/",
+    "instagramShortcode": "DNqyLP2y1Vt",
+    "keywords": [
+      "karesansui",
+      "gravier",
+      "pierres",
+      "zen",
+      "méditation",
+      "muromachi",
+      "jardin sec"
+    ]
+  },
+  {
+    "id": "ginkakuji",
+    "day": 22,
+    "title": "Pavillon d'Argent — Ginkaku-ji",
+    "latitude": 35.0270923,
+    "longitude": 135.7973148,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Temple construit sans jamais être argenté. Le cône de sable géométrique du jardin (kogetsudai) et le tapis de mousse en font l'un des lieux les plus singuliers et méditatifs de Kyoto.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ginkakuji6.jpg",
+    "architect": "Traditionnel",
+    "year": 1482,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/2cttWmwthWrkb9RS8",
+    "instagramUrl": "https://www.instagram.com/reel/DNvxvAG5LVv/",
+    "instagramShortcode": "DNvxvAG5LVv",
+    "keywords": [
+      "sable",
+      "mousse",
+      "zen",
+      "ashikaga",
+      "muromachi",
+      "contemplation"
+    ]
+  },
+  {
+    "id": "kiyomizudera",
+    "day": 23,
+    "title": "Temple Kiyomizu-dera",
+    "latitude": 34.9946662,
+    "longitude": 135.784661,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Scène principale du temple érigée sur une falaise au-dessus de Kyoto sur 139 piliers de bois, sans un seul clou. Son butai — scène volante — est la métaphore constructive du saut de foi dans l'incertain.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kiyomizudera_Nov2019.jpg",
+    "architect": "Traditionnel",
+    "year": 1633,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kiyomizu-dera%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DN1H1j1ZJd4/",
+    "instagramShortcode": "DN1H1j1ZJd4",
+    "keywords": [
+      "bois",
+      "falaise",
+      "scène",
+      "edo",
+      "bouddhisme",
+      "monumental",
+      "veranda"
+    ]
+  },
+  {
+    "id": "uji-station",
+    "day": 24,
+    "title": "Gare d'Uji (Kintetsu)",
+    "latitude": 34.894184,
+    "longitude": 135.8064161,
+    "category": "transport",
+    "categories": [
+      "transport"
+    ],
+    "categoryLabels": [
+      "Transport"
+    ],
+    "shortDescription": "Gare de banlieue dont la charpente en arc de bois inspirée des structures traditionnelles donne toute sa dignité au programme modeste — un exemple rare de transport ordinaire traité avec autant de soin formel que les grands équipements culturels.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Uji_Station_Kintetsu.jpg",
+    "architect": null,
+    "year": 1994,
+    "cityOrArea": "Uji, Kyoto",
+    "tags": [
+      "Transport"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/Au78kuFha8wPgMgy9",
+    "instagramUrl": "https://www.instagram.com/reel/DN8OJ7jEurM/",
+    "instagramShortcode": "DN8OJ7jEurM",
+    "keywords": [
+      "bois",
+      "arc",
+      "gare",
+      "vernaculaire moderne",
+      "menuiserie"
+    ]
+  },
+  {
+    "id": "byodo-in",
+    "day": 25,
+    "title": "Byōdō-in",
+    "latitude": 34.8892908,
+    "longitude": 135.8076783,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Temple de l'époque Heian dont le Hoo-do, Pavillon du Phénix, a inspiré le dessin de la pièce de 10 yens. Ses ailes symétriques semblent prêtes à s'envoler au-dessus du lac — monument du XIe siècle qui a défini l'image du Japon classique.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Byodo-in_1.jpg",
+    "architect": "Traditionnel",
+    "year": 1052,
+    "cityOrArea": "Uji, Kyoto",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Byodo-in%2C%20Uji%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DOE1lOIEoH4/",
+    "instagramShortcode": "DOE1lOIEoH4",
+    "keywords": [
+      "heian",
+      "phénix",
+      "lac",
+      "classique",
+      "bouddhisme amida",
+      "pavillon"
+    ]
+  },
+  {
+    "id": "todai-ji",
+    "day": 26,
+    "title": "Tōdai-ji — Daibutsuden",
+    "latitude": 34.6888653,
+    "longitude": 135.839818,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Plus grande structure de bois du monde, abritant le Grand Bouddha de bronze de 15 mètres. Le bâtiment actuel (1709) est réduit de deux tiers par rapport à l'original du VIIIe siècle : la démesure originelle reste inimaginable.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/TodaijiDaibutsuden1.jpg",
+    "architect": "Traditionnel",
+    "year": 752,
+    "cityOrArea": "Nara",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Todai-ji%20Daibutsuden%2C%20Nara%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DOJ1iWbk8c6/",
+    "instagramShortcode": "DOJ1iWbk8c6",
+    "keywords": [
+      "bois",
+      "daibutsu",
+      "nara",
+      "monumental",
+      "bouddhisme",
+      "charpente",
+      "ancien"
+    ]
+  },
+  {
+    "id": "horyu-ji",
+    "day": 27,
+    "title": "Temple Hōryū-ji",
+    "latitude": 34.6147234,
+    "longitude": 135.7341813,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Ensemble de bâtiments en bois les plus anciens du monde, fondé au VIIe siècle. La pagode à cinq niveaux tient debout depuis 1 400 ans sur un poteau central unique — la solution parasismique la plus sophistiquée de l'Antiquité.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Horyu-ji05s3200.jpg",
+    "architect": "Traditionnel",
+    "year": 607,
+    "cityOrArea": "Ikaruga, Nara",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Horyu-ji%20Temple%2C%20Nara%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DONBdtoEo5P/",
+    "instagramShortcode": "DONBdtoEo5P",
+    "keywords": [
+      "bois",
+      "pagode",
+      "asuka",
+      "prince shotoku",
+      "parasismique",
+      "ancien",
+      "bouddhisme"
+    ]
+  },
+  {
+    "id": "osaka-expo-2025",
+    "day": 28,
+    "title": "Osaka Expo 2025",
+    "latitude": 34.6453572,
+    "longitude": 135.3949642,
+    "category": "site",
+    "categories": [
+      "site",
+      "culture"
+    ],
+    "categoryLabels": [
+      "Site",
+      "Culture"
+    ],
+    "shortDescription": "Exposition universelle sur l'île artificielle de Yumeshima, dominée par le Grand Anneau de bois lamellé de 615 mètres de diamètre — la plus grande structure circulaire de bois au monde. Un laboratoire grandeur nature de l'architecture bioclimatique contemporaine.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Expo_2025_Osaka_Kansai_logo.svg",
+    "architect": "Divers",
+    "year": 2025,
+    "cityOrArea": "Yumeshima, Osaka",
+    "tags": [
+      "Site",
+      "Culture"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo%202025%20Osaka%2C%20Kansai%2C%20Yumeshima%2C%20Osaka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DOUdZTAEmxz/",
+    "instagramShortcode": "DOUdZTAEmxz",
+    "keywords": [
+      "bois",
+      "anneau",
+      "lamellé",
+      "contemporain",
+      "exposition",
+      "bioclimatique"
+    ]
+  },
+  {
+    "id": "expo-70",
+    "day": 29,
+    "title": "Expo '70 — Tour du Soleil",
+    "latitude": 34.8083595,
+    "longitude": 135.5323812,
+    "category": "site",
+    "categories": [
+      "site",
+      "culture"
+    ],
+    "categoryLabels": [
+      "Site",
+      "Culture"
+    ],
+    "shortDescription": "Tour emblématique de l'Expo d'Osaka 1970, œuvre de Taro Okamoto. Ses quatre visages — Soleil, Soleil d'or, Soleil noir et Futur — constituent un manifeste anti-rationaliste au cœur du parc Banpaku.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tower_of_the_Sun_2013.jpg",
+    "architect": "Taro Okamoto",
+    "year": 1970,
+    "cityOrArea": "Suita, Osaka",
+    "tags": [
+      "Site",
+      "Culture"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo%20%2770%20Commemorative%20Park%2C%20Suita%2C%20Osaka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DOjA7T4ktag/",
+    "instagramShortcode": "DOjA7T4ktag",
+    "keywords": [
+      "sculpture",
+      "symbolique",
+      "brutalisme",
+      "années 70",
+      "okamoto",
+      "expo"
+    ]
+  },
+  {
+    "id": "icc-kyoto",
+    "day": 30,
+    "title": "Centre International de Conférences de Kyoto",
+    "latitude": 35.0617293,
+    "longitude": 135.7831037,
+    "category": "culture",
+    "categories": [
+      "culture"
+    ],
+    "categoryLabels": [
+      "Culture"
+    ],
+    "shortDescription": "Centre de conférences monumentale par Kisho Kurokawa, dont les toits inversés soulèvent le programme vers le ciel. Site de la signature du Protocole de Kyoto (1997), monument du métabolisme japonais.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kyoto_International_Conference_Center.jpg",
+    "architect": "Kisho Kurokawa",
+    "year": 1966,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Culture"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/MMGXJahux2eZbiPg9",
+    "instagramUrl": "https://www.instagram.com/reel/DOtwJrwkh6E/",
+    "instagramShortcode": "DOtwJrwkh6E",
+    "keywords": [
+      "métabolisme",
+      "toits inversés",
+      "béton",
+      "conférences",
+      "kurokawa",
+      "années 60"
+    ]
+  },
+  {
+    "id": "villa-katsura",
+    "day": 31,
+    "title": "Villa Impériale de Katsura",
+    "latitude": 34.983991,
+    "longitude": 135.709572,
+    "category": "traditionnel",
+    "categories": [
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Traditionnel"
+    ],
+    "shortDescription": "Résidence de villégiature impériale du XVIIe siècle, fondement de tout le mouvement moderne japonais. Gropius et Le Corbusier la visitèrent avec émotion : dans ses asymétries réglées et ses modules de tatami, tout le modernisme est déjà là.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Katsura_Rikyu_Shokintei.jpg",
+    "architect": "Traditionnel",
+    "year": 1645,
+    "cityOrArea": "Kyoto",
+    "tags": [
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Katsura%20Imperial%20Villa%2C%20Kyoto%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DO1kvMHEhn6/",
+    "instagramShortcode": "DO1kvMHEhn6",
+    "keywords": [
+      "tatami",
+      "asymétrie",
+      "modernisme avant l'heure",
+      "jardin",
+      "edo",
+      "classique",
+      "shoin"
+    ]
+  },
+  {
+    "id": "ise-jingu",
+    "day": 32,
+    "title": "Grand Sanctuaire d'Ise",
+    "latitude": 34.4550157,
+    "longitude": 136.7251851,
+    "category": "religieux",
+    "categories": [
+      "religieux",
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "shortDescription": "Sanctuaire reconstruit à l'identique tous les 20 ans depuis 1 300 ans. Les charpentiers transmettent le savoir-faire de génération en génération — l'architecture comme acte rituel permanent : le bâtiment n'existe que dans son renouvellement.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ise_Grand_Shrine_-_Naiku_inner_shrine_-_2009.jpg",
+    "architect": "Traditionnel",
+    "year": null,
+    "cityOrArea": "Ise, Mie",
+    "tags": [
+      "Religieux",
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ise%20Grand%20Shrine%2C%20Mie%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DPHZKloEklU/",
+    "instagramShortcode": "DPHZKloEklU",
+    "keywords": [
+      "shinto",
+      "reconstruction",
+      "rituel",
+      "cyprès",
+      "ancien",
+      "sacré"
+    ]
+  },
+  {
+    "id": "toba-maritime-museum",
+    "day": 33,
+    "title": "Musée de la Mer de Toba",
+    "latitude": 34.4492668,
+    "longitude": 136.8994237,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée maritime de Hiroshi Naito dont les auvents en bois patiné évoquent les séchoirs à poissons de la côte. Naito y développe une architecture de la mémoire locale et du paysage côtier, loin des abstractions métropolitaines.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Toba_sea-folk_museum01n3200.jpg",
+    "architect": "Hiroshi Naito",
+    "year": 1992,
+    "cityOrArea": "Toba, Mie",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/aQ64rWSGb2R5cUsM7",
+    "instagramUrl": "https://www.instagram.com/reel/DPM8xoVkuCx/",
+    "instagramShortcode": "DPM8xoVkuCx",
+    "keywords": [
+      "bois",
+      "mer",
+      "vernaculaire",
+      "contextuel",
+      "naito"
+    ]
+  },
+  {
+    "id": "pl-tower",
+    "day": 34,
+    "title": "Tour PL",
+    "latitude": 34.5022262,
+    "longitude": 135.5859195,
+    "category": "monument",
+    "categories": [
+      "monument",
+      "religieux"
+    ],
+    "categoryLabels": [
+      "Monument",
+      "Religieux"
+    ],
+    "shortDescription": "Tour de 180 mètres appartenant à la religion Perfect Liberty Kyodan, construite pour déclencher annuellement le plus grand feu d'artifice du Japon. Mélange étrange et fascinant de religieux et de spectaculaire dans la banlieue d'Osaka.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/PL_Tower.jpg",
+    "architect": null,
+    "year": 1970,
+    "cityOrArea": "Tondabayashi, Osaka",
+    "tags": [
+      "Monument",
+      "Religieux"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=PL%20Peace%20Tower%2C%20Tondabayashi%2C%20Osaka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DPXAmDwk5PR/",
+    "instagramShortcode": "DPXAmDwk5PR",
+    "keywords": [
+      "béton",
+      "religieux",
+      "monumental",
+      "années 70",
+      "tour"
+    ]
+  },
+  {
+    "id": "umeda-sky-building",
+    "day": 35,
+    "title": "Umeda Sky Building",
+    "latitude": 34.7052872,
+    "longitude": 135.4896527,
+    "category": "bureau",
+    "categories": [
+      "bureau",
+      "monument"
+    ],
+    "categoryLabels": [
+      "Bureau",
+      "Monument"
+    ],
+    "shortDescription": "Deux tours reliées à 170 mètres d'altitude par une Sky Garden en anneau, avec des escalators extérieurs en tubes de verre vertigineux. Hara pousse la ville verticale jusqu'à l'abstraction totale.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Umeda_Sky_Building_2009.JPG",
+    "architect": "Hiroshi Hara",
+    "year": 1993,
+    "cityOrArea": "Umeda, Osaka",
+    "tags": [
+      "Bureau",
+      "Monument"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Umeda%20Sky%20Building%2C%20Osaka%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DPenlrok1sG/",
+    "instagramShortcode": "DPenlrok1sG",
+    "keywords": [
+      "tours",
+      "passerelle",
+      "vertige",
+      "panorama",
+      "postmoderne",
+      "hara"
+    ]
+  },
+  {
+    "id": "honpukuji-water-temple",
+    "day": 36,
+    "title": "Temple de l'Eau — Honpuku-ji",
+    "latitude": 34.5463873,
+    "longitude": 134.9890286,
+    "category": "religieux",
+    "categories": [
+      "religieux"
+    ],
+    "categoryLabels": [
+      "Religieux"
+    ],
+    "shortDescription": "Temple bouddhiste dont la salle principale est souterraine, accessible en descendant à travers un bassin de nénuphars elliptique. Ando cache le sacré sous l'eau — on entre dans le temple en traversant le miroir végétal.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Honpukuji_Water_Temple_lotus_pond.jpg",
+    "architect": "Tadao Ando",
+    "year": 1991,
+    "cityOrArea": "Awaji, Hyōgo",
+    "tags": [
+      "Religieux"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Honpukuji%20Water%20Temple%2C%20Awaji%2C%20Hyogo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DPuOZIVku5r/",
+    "instagramShortcode": "DPuOZIVku5r",
+    "keywords": [
+      "béton",
+      "eau",
+      "bouddhisme",
+      "lotus",
+      "souterrain",
+      "ando"
+    ]
+  },
+  {
+    "id": "yumebutai",
+    "day": 37,
+    "title": "Yumebutai",
+    "latitude": 34.5608495,
+    "longitude": 135.0084363,
+    "category": "site",
+    "categories": [
+      "site",
+      "culture"
+    ],
+    "categoryLabels": [
+      "Site",
+      "Culture"
+    ],
+    "shortDescription": "Complexe de conférences et jardins en terrasses sur l'île d'Awaji, construit sur les cicatrices laissées par les prélèvements de terre du chantier du Kansai. Ando répare le paysage en l'habitant : cent jardins de fleurs enchâssés dans les murs de béton.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Awaji_Yumebutai_04.jpg",
+    "architect": "Tadao Ando",
+    "year": 2000,
+    "cityOrArea": "Awaji, Hyōgo",
+    "tags": [
+      "Site",
+      "Culture"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Awaji%20Yumebutai%2C%20Awaji%2C%20Hyogo%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DQHNbPAEnMv/",
+    "instagramShortcode": "DQHNbPAEnMv",
+    "keywords": [
+      "terrasses",
+      "béton",
+      "jardins",
+      "réhabilitation",
+      "monumental",
+      "ando"
+    ]
+  },
+  {
+    "id": "teshima-art-museum",
+    "day": 38,
+    "title": "Musée d'Art de Teshima",
+    "latitude": 34.4897033,
+    "longitude": 134.0903344,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Coque de béton blanc sans structure intérieure, ouverte sur deux alvéoles vers le ciel, au milieu des rizières. L'œuvre de Rei Naito à l'intérieur — perles d'eau qui roulent sur le sol — ne peut être photographiée. L'architecture comme silence absolu.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Teshima_Art_Museum_(8797572559).jpg",
+    "architect": "Ryue Nishizawa",
+    "year": 2010,
+    "cityOrArea": "Teshima, Kagawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Teshima%20Art%20Museum%2C%20Teshima%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DTLuIUwE88c/",
+    "instagramShortcode": "DTLuIUwE88c",
+    "keywords": [
+      "béton",
+      "coque",
+      "silence",
+      "île",
+      "contemporain",
+      "nishizawa",
+      "minimal"
+    ]
+  },
+  {
+    "id": "naoshima",
+    "day": 39,
+    "title": "Naoshima — Île de l'Art",
+    "latitude": 34.474862,
+    "longitude": 133.987378,
+    "category": "site",
+    "categories": [
+      "site",
+      "culture"
+    ],
+    "categoryLabels": [
+      "Site",
+      "Culture"
+    ],
+    "shortDescription": "Île transformée depuis 1992 en musée à ciel ouvert par la fondation Benesse. Bâtiments d'Ando, œuvres de James Turrell et Richard Serra, maisons-art : un art de la rencontre entre architecture, nature et création contemporaine.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Naoshima_Island_Japan.jpg",
+    "architect": "Tadao Ando + divers",
+    "year": 1992,
+    "cityOrArea": "Naoshima, Kagawa",
+    "tags": [
+      "Site",
+      "Culture"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Naoshima%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DTS5duJEnfZ/",
+    "instagramShortcode": "DTS5duJEnfZ",
+    "keywords": [
+      "île",
+      "art contemporain",
+      "benesse",
+      "paysage",
+      "ando"
+    ]
+  },
+  {
+    "id": "chichu-art-museum",
+    "day": 40,
+    "title": "Chichu Art Museum",
+    "latitude": 34.4477479,
+    "longitude": 133.9847175,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée entièrement enterré dans la colline de Naoshima, éclairé exclusivement en lumière naturelle. Ando taille dans le sol des géométries pures pour dialoguer avec les Nymphéas de Monet et les installations lumineuses de James Turrell.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichu_art_museum01s2560.jpg",
+    "architect": "Tadao Ando",
+    "year": 2004,
+    "cityOrArea": "Naoshima, Kagawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Chichu%20Art%20Museum%2C%20Naoshima%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DT0sGK0gKqw/",
+    "instagramShortcode": "DT0sGK0gKqw",
+    "keywords": [
+      "souterrain",
+      "lumière naturelle",
+      "monet",
+      "turrell",
+      "géométrique",
+      "ando"
+    ]
+  },
+  {
+    "id": "lee-ufan-museum",
+    "day": 41,
+    "title": "Musée Lee Ufan",
+    "latitude": 34.4485238,
+    "longitude": 133.9891177,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée d'Ando pour l'artiste coréen Lee Ufan, fondateur du mouvement Mono-ha. Le bâtiment se creuse dans la colline pour créer une série de cours où vides, pleins et objets dialoguent dans la tradition japonaise de la retenue.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Lee_Ufan_Museum_Naoshima_exterior.jpg",
+    "architect": "Tadao Ando",
+    "year": 2010,
+    "cityOrArea": "Naoshima, Kagawa",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Lee%20Ufan%20Museum%2C%20Naoshima%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DUjCPutALM_/",
+    "instagramShortcode": "DUjCPutALM_",
+    "keywords": [
+      "mono-ha",
+      "vide",
+      "retenue",
+      "souterrain",
+      "ando"
+    ]
+  },
+  {
+    "id": "anabuki-arena",
+    "day": 42,
+    "title": "Anabuki Arena Tokushima",
+    "latitude": 34.354164,
+    "longitude": 134.046757,
+    "category": "sport",
+    "categories": [
+      "sport"
+    ],
+    "categoryLabels": [
+      "Sport"
+    ],
+    "shortDescription": "Salle omnisports de Tokushima dont la grande toiture de bois en arc rappelle la courbure du Yoshino-gawa. SANAA déploie une structure légère et transparente qui redéfinit le rapport entre l'équipement sportif et la ville de province.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokushima_prefectural_sports_center.jpg",
+    "architect": "SANAA",
+    "year": 2015,
+    "cityOrArea": "Tokushima",
+    "tags": [
+      "Sport"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Anabuki%20Arena%20Kagawa%2C%20Takamatsu%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DU8h93SjWNA/",
+    "instagramShortcode": "DU8h93SjWNA",
+    "keywords": [
+      "bois",
+      "sport",
+      "toiture",
+      "contemporain",
+      "sanaa"
+    ]
+  },
+  {
+    "id": "kagawa-government-office",
+    "day": 43,
+    "title": "Préfecture de Kagawa",
+    "latitude": 34.3401166,
+    "longitude": 134.0433119,
+    "category": "civique",
+    "categories": [
+      "civique"
+    ],
+    "categoryLabels": [
+      "Civique"
+    ],
+    "shortDescription": "Bâtiment administratif de 1958 qui applique les proportions du bois à la structure béton, créant un édifice solennel aux piliers-consoles évoquant la menuiserie traditionnelle. Chef-d'œuvre de Tange, il a redéfini le langage de l'institution publique au Japon.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Kagawa_Prefectural_Government_Main_Hall.jpg",
+    "architect": "Kenzo Tange",
+    "year": 1958,
+    "cityOrArea": "Takamatsu, Kagawa",
+    "tags": [
+      "Civique"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kagawa%20Prefectural%20Government%20Office%2C%20Takamatsu%2C%20Kagawa%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DVHSEkRADjs/",
+    "instagramShortcode": "DVHSEkRADjs",
+    "keywords": [
+      "béton",
+      "bois",
+      "modernisme",
+      "années 50",
+      "civique",
+      "tange"
+    ]
+  },
+  {
+    "id": "makino-botanical-garden",
+    "day": 44,
+    "title": "Jardin Botanique Makino",
+    "latitude": 33.547908,
+    "longitude": 133.5791829,
+    "category": "site",
+    "categories": [
+      "site",
+      "musee"
+    ],
+    "categoryLabels": [
+      "Site",
+      "Musée"
+    ],
+    "shortDescription": "Jardin botanique de Kochi dédié au botaniste Tomitaro Makino, dont les pavillons de Hiroshi Naito s'inscrivent avec humilité dans la forêt des collines. L'architecture comme prolongement de la nature plutôt qu'imposition sur elle.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Makino_Botanical_Garden_entrance.jpg",
+    "architect": "Hiroshi Naito",
+    "year": 1999,
+    "cityOrArea": "Kochi",
+    "tags": [
+      "Site",
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Makino%20Botanical%20Garden%2C%20Kochi%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DV6H9DmjVWf/",
+    "instagramShortcode": "DV6H9DmjVWf",
+    "keywords": [
+      "bois",
+      "nature",
+      "botanique",
+      "contextuel",
+      "naito"
+    ]
+  },
+  {
+    "id": "yusuhara-bridge-museum",
+    "day": 45,
+    "title": "Musée-Pont de Yusuhara",
+    "latitude": 33.3873147,
+    "longitude": 132.9441374,
+    "category": "musee",
+    "categories": [
+      "musee"
+    ],
+    "categoryLabels": [
+      "Musée"
+    ],
+    "shortDescription": "Musée de l'artisanat local construit sous un pont de bois couvert qui enjambe la route principale du bourg. Kengo Kuma fusionne infrastructure, programme culturel et architecture vernaculaire dans les montagnes de Kochi.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Yusuhara_Wooden_Bridge_Museum.jpg",
+    "architect": "Kengo Kuma",
+    "year": 2010,
+    "cityOrArea": "Yusuhara, Kochi",
+    "tags": [
+      "Musée"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yusuhara%20Wooden%20Bridge%20Museum%2C%20Yusuhara%2C%20Kochi%2C%20Japan",
+    "instagramUrl": "https://www.instagram.com/reel/DWZ1grRADDW/",
+    "instagramShortcode": "DWZ1grRADDW",
+    "keywords": [
+      "bois",
+      "pont",
+      "vernaculaire",
+      "contemporain",
+      "kuma"
+    ]
+  },
+  {
+    "id": "dogo-onsen",
+    "day": 46,
+    "title": "Dogo Onsen Honkan",
+    "latitude": 33.8520748,
+    "longitude": 132.7864098,
+    "category": "traditionnel",
+    "categories": [
+      "traditionnel"
+    ],
+    "categoryLabels": [
+      "Traditionnel"
+    ],
+    "shortDescription": "Le plus ancien établissement de bains thermaux actif du Japon (1894), probablement l'inspiration de Miyazaki pour 'Le Voyage de Chihiro'. Son architecture de pagode folk-moderne attire autant que ses eaux.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Dogo_Onsen_Honkan.JPG",
+    "architect": "Traditionnel",
+    "year": 1894,
+    "cityOrArea": "Matsuyama, Ehime",
+    "tags": [
+      "Traditionnel"
+    ],
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dogo%20Onsen%20Honkan%2C%20Matsuyama%2C%20Ehime%2C%20Japan",
+    "instagramUrl": null,
+    "instagramShortcode": null,
+    "keywords": [
+      "meiji",
+      "thermal",
+      "pagode",
+      "traditionnel",
+      "edo",
+      "miyazaki"
+    ]
+  },
+  {
+    "id": "shimanami-kaido",
+    "day": 47,
+    "title": "Shimanami Kaidō",
+    "latitude": 34.2599109,
+    "longitude": 133.059013,
+    "category": "infrastructure",
+    "categories": [
+      "infrastructure",
+      "site"
+    ],
+    "categoryLabels": [
+      "Infrastructure",
+      "Site"
+    ],
+    "shortDescription": "Voie express et piste cyclable de 70 km reliant Honshu à Shikoku par six îles de la mer Intérieure. Six ponts aux gabarits différents, dont le grand pont de Tatara, composent un récit de l'ingénierie structurale contemporaine traversé à vélo.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Tatara_Bridge_Ōshima.jpg",
+    "architect": null,
+    "year": 1999,
+    "cityOrArea": "Mer Intérieure de Seto",
+    "tags": [
+      "Infrastructure",
+      "Site"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/fHy3M8ZwyFx6u1HM7",
+    "instagramUrl": null,
+    "instagramShortcode": null,
+    "keywords": [
+      "pont",
+      "infrastructure",
+      "mer",
+      "ingénierie",
+      "cyclisme",
+      "seto"
+    ]
+  },
+  {
+    "id": "shinsho-temple",
+    "day": 48,
+    "title": "Temple Shinsho-ji",
+    "latitude": 34.4270476,
+    "longitude": 133.3087332,
+    "category": "religieux",
+    "categories": [
+      "religieux"
+    ],
+    "categoryLabels": [
+      "Religieux"
+    ],
+    "shortDescription": "Temple bouddhiste Shingon sur l'île d'Ōshima, point de pèlerinage sur le chemin de Shikoku. Illustre l'intégration de l'architecture religieuse japonaise dans le paysage insulaire de la mer Intérieure de Seto.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Shinsho-ji_temple_Imabari.jpg",
+    "architect": "Traditionnel",
+    "year": null,
+    "cityOrArea": "Ōshima, Ehime",
+    "tags": [
+      "Religieux"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/jB11c8WgEH84yWdF7",
+    "instagramUrl": null,
+    "instagramShortcode": null,
+    "keywords": [
+      "religieux",
+      "zen",
+      "contemporain",
+      "moderne",
+      "art"
+    ]
+  },
+  {
+    "id": "hiroshima-incineration-plant",
+    "day": 49,
+    "title": "Usine d'Incinération de Naka — Hiroshima",
+    "latitude": 34.3584652,
+    "longitude": 132.4419613,
+    "category": "infrastructure",
+    "categories": [
+      "infrastructure"
+    ],
+    "categoryLabels": [
+      "Infrastructure"
+    ],
+    "shortDescription": "Usine de traitement des déchets traitée avec la rigueur formelle d'un musée : façades de briques, cheminées sculptées, promenades publiques sur les toits. Taniguchi élève l'infrastructure industrielle au rang d'équipement civique digne de la ville.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Hiroshima_Naka_Incineration_Plant.jpg",
+    "architect": "Yoshio Taniguchi",
+    "year": 2004,
+    "cityOrArea": "Hiroshima",
+    "tags": [
+      "Infrastructure"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/johTfq3MMVvPAZR96",
+    "instagramUrl": null,
+    "instagramShortcode": null,
+    "keywords": [
+      "infrastructure",
+      "brique",
+      "industrielle",
+      "civique",
+      "mer",
+      "taniguchi"
+    ]
+  },
+  {
+    "id": "hiroshima-peace-memorial",
+    "day": 50,
+    "title": "Mémorial de la Paix de Hiroshima",
+    "latitude": 34.3915027,
+    "longitude": 132.4531578,
+    "category": "monument",
+    "categories": [
+      "monument"
+    ],
+    "categoryLabels": [
+      "Monument"
+    ],
+    "shortDescription": "Mémorial de la Paix conçu par Kenzo Tange en 1955, premier grand projet d'après-guerre au Japon. Le cénotaphe en arc de béton encadre le Dôme et la flamme éternelle dans une composition axiale rigoureuse — l'architecture comme instrument de mémoire collective et de réconciliation.",
+    "imageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Atomic_bomb_dome_Hiroshima_2.jpg",
+    "architect": "Kenzo Tange",
+    "year": 1915,
+    "cityOrArea": "Hiroshima",
+    "tags": [
+      "Monument"
+    ],
+    "googleMapsUrl": "https://maps.app.goo.gl/9HARbaUUM8G8mgfU8",
+    "instagramUrl": null,
+    "instagramShortcode": null,
+    "keywords": [
+      "mémorial",
+      "axe",
+      "modernisme",
+      "paix",
+      "béton",
+      "tange"
+    ]
+  }
+]
